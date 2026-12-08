@@ -182,6 +182,8 @@ ERP "Standard Selling" 530.556 — KHÔNG dùng. Không thấy gối tặng tron
 - **20cm (Tú chốt 10/11/2026: lấy bảng niêm yết 20cm GIẢM 30% rồi CỘNG 500.000)**: niêm yết 5.400.000 | 6.000.000 | 6.600.000 | 7.200.000 | 7.800.000 | 8.400.000 | 9.000.000 → giá bán gồm VAT: 4.280.000 | 4.700.000 | 5.120.000 | 5.540.000 | **5.960.000** | 6.380.000 | 6.800.000 (cột 1m…2m2). Mã RTG20-1/-2/-4/-6/-8/-2020/-2022 (thêm RTG20-3, -5 kiểu cũ).
 - Áo lưới đi kèm: mã AL<dày>-<đuôi kiểu Nano: 1=1m2, 2=1m4, 3=1m6, 4=1m8, 5=2m, 6=2m2>, 100.000 gồm VAT (Tú gọi "AL20-8" = trên ERP là **AL20-4** áo lưới 20cm 1m8). Thường chỉ có ở Kho Tổ May.
 
+> 08/12/2026: bảng Gold Max chính thức (PDF VN26-01/02/03 trang 8, **áp dụng từ 20/11/2026**, giống 3 miền, có thêm 1m/1m2/2m/2m2) ở `du-lieu/bang-gia-pdf-2026-12/`.
+
 ## F. GOLD MAX Việt Nhật — giá đại lý (Tú gửi ảnh bảng VN26-01 trang 8, 13/11/2026; "chiết khấu 69% trên niêm yết", áp dụng từ 22/10/2026, gồm VAT, bảng KHÔNG chia miền)
 | Dày | 1m | 1m2 | 1m4 | 1m6 | 1m8 | 2m | 2m2 |
 |---|---|---|---|---|---|---|---|

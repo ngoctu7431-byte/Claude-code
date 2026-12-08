@@ -27,15 +27,19 @@ các tờ `references/` là bản đầy đủ có lịch sử — luật ghi ng
 ## 2. Khách & giá (`references/khach-mien.md`, `references/bang-gia-2026.md`, `references/luat-tinh-gia.md`)
 - Tìm Customer theo tên/SĐT; nhiều hồ sơ → chọn hồ sơ có đơn gần đây, báo rõ đã chọn cái nào.
 - **Chỉ dùng "Giá đại lý - Miền Nam/Trung/Bắc"**, KHÔNG dùng giá riêng theo khách. Chưa biết miền → HỎI.
-- Giá gồm VAT = **ERP Item Price của bảng miền × 1,08** (nguồn chính) → thiếu thì `bang-gia-2026.md` → CSV. ERP nhận `rate` = gồm VAT ÷ 1,08.
+- Giá gồm VAT = **ERP Item Price của bảng miền × 1,08** (nguồn chính) → thiếu/lệch thì **bảng PDF Tú gửi 08/12/2026**
+  `references/du-lieu/bang-gia-pdf-2026-12/` (VN26-01 Nam · VN26-02 Trung · VN26-03 Bắc · TV26-01 Thuần Việt · phu_kien) → `bang-gia-2026.md`.
+  ERP nhận `rate` = gồm VAT ÷ 1,08. ERP lệch bảng PDF → báo Tú, theo PDF.
   Thuần Việt (Standard, Premium, 3-Zone, Titan, LTPR…) giá như nhau mọi miền.
-  Gold Max (như nhau 3 miền, ERP CHƯA có giá → gõ tay): 10cm 1m4 1.410k · 1m6 1.460k · 1m8 1.630k; 15cm 1.810k/1.860k/2.080k;
-  20cm 2.210k/2.300k/2.480k. (Kiểm lại `bang-gia-2026.md` mục F trước khi dùng.)
+  Gold Max (như nhau 3 miền, áp dụng từ 20/11/2026; ERP có thể CHƯA có giá → gõ tay theo bảng PDF): 10cm 1m 1.240k · 1m2 1.320k ·
+  1m4 1.410k · 1m6 1.460k · 1m8 1.630k · 2m 2.030k · 2m2 2.210k; 15cm (1m4→2m2) 1.810k/1.860k/2.080k/2.480k/2.650k;
+  20cm 2.210k/2.300k/2.480k/2.920k/3.100k.
 - **Tăng size** = giá tấm gốc + phí (gồm VAT) × **số nấc 20cm** (1–20cm = 1 lần, 21–40 = 2 lần…). Phí từ 12/11/2026:
   Nano 150k · Nano Plus 200k · Sora/Standard/Premium/Latex Gold/Gold Max 300k · 3-Zone/King Home/Enzo 400k · Legend/Ultimate 500k ·
   Hybrid 600k · Natural/Coolax/Latex/Latex Premium 1.000k. VD Sora 2m×2m5×10 Nam = 1.390.000 + 2×300.000 = 1.990.000.
 - **Hạ size:** mã chuẩn lớn hơn gần nhất, giá tấm đó.
-- Dày 25p = giá 15p + 10p. Sora gấp 3 = Sora thường +150k (anh Thảo: Nano gấp +100k).
+- Dày 25p = giá 15p + 10p. **Nệm gấp (Sora, Nano) = nệm thường cùng dòng/dày/size +150k, MỌI khách kể cả anh Hữu Thảo**
+  (Tú chốt 08/12/2026, bỏ ngoại lệ Nano gấp +100k cũ; bảng PDF Gấp 3 cả 3 miền đều đúng +150k). Anh Hữu Thảo = Miền Nam.
 - **Kích thước đặt** (hạ/tăng size): tick `ntv_kt_dat` + `ntv_kt_rong/dai/day` trên dòng, ERP tự viết mô tả (`references/kich-thuoc-dat.md`).
 - Báo giá LUÔN kèm cả giá chưa VAT.
 - Tạo đơn mà giá gõ khác giá bảng ERP → tự kiểm lại (nhầm cột 1m6 đơn 01376). Dòng tăng size thì lệch là đúng.
@@ -125,6 +129,8 @@ Chỉ xoá đơn NHÁP do chính em tạo dư (vd sau khi gom đơn theo lệnh 
 để lần đóng gói sau gộp vào máy tính.
 
 ## Nhật ký đóng gói
+- **08/12/2026 (cloud):** thêm bảng giá PDF Tú gửi (VN26-01/02/03 + TV26-01) vào `references/du-lieu/bang-gia-pdf-2026-12/`;
+  nệm gấp +150k cho mọi khách (bỏ ngoại lệ anh Thảo +100k); Gold Max đủ bảng, áp dụng từ 20/11/2026.
 - **08/12/2026 (máy tính):** viết lại theo luật mới nhất: CTKM Tết 2027 (≥10 tấm mới là đơn CTKM, tách, tag; gối 0đ GNN-LS/GON-1;
   nệm quà không vào đơn), báo tồn 3 số, giá ERP ×1,08 + chỉ bảng miền, phí tăng size 12/11 + nấc 20cm, Gold Max, kích thước đặt
   ntv_kt_*, Tú tự submit, Yêu cầu vật tư gồm mọi mã thiếu, bảng khách mặc định. References chép lại từ sổ nhớ 08/12/2026.

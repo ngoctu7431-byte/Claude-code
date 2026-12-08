@@ -37,4 +37,6 @@ hậu tố của mã gấp không trùng với mã thường (`SORA10-1` là 100
 ## Lên đơn hàng mới trên ERP
 
 Luật đầy đủ, mới nhất (đóng gói 08/12/2026) nằm ở skill `.claude/skills/len-don-erp/` — đọc `SKILL.md` trước khi lên đơn.
-Luật trong skill ghi ngày sau thì đè luật cũ ở file này (ví dụ: khách Nguyễn Hữu Thảo Nano gấp chỉ +100.000).
+Luật trong skill ghi ngày sau thì đè luật cũ ở file này.
+Bảng giá đại lý chuẩn (PDF 08/12/2026): `.claude/skills/len-don-erp/references/du-lieu/bang-gia-pdf-2026-12/`.
+Nệm gấp +150.000 áp cho MỌI khách, kể cả anh Hữu Thảo (Miền Nam) — Tú chốt 08/12/2026.

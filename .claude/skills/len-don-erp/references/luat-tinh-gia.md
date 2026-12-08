@@ -41,7 +41,8 @@ Cách báo giá:
   Premium Thuần Việt 1m8 dày 15cm; "Standrad" = Standard; "Lò xo cloudy" = Loxo Cloudy 28cm.
 - **Nệm gấp 2 / gấp 3 (vd Sora gấp: mã SR2…, SR3…; Nano gấp 3 Na3…) = giá nệm thường cùng dòng, cùng size, cùng
   dày (theo miền) + 150.000** (đã gồm VAT; Tú chốt 05/10/2026).
-  **Ngoại lệ khách Nguyễn Hữu Thảo** (Tú chốt 08/10/2026): Sora gấp **+150.000**, **Nano gấp +100.000**. Mọi đại lý
+  ~~**Ngoại lệ khách Nguyễn Hữu Thảo** (Tú chốt 08/10/2026): Sora gấp **+150.000**, **Nano gấp +100.000**.~~
+  **BỎ ngoại lệ — Tú chốt 08/12/2026: "Anh Hữu Thảo là miền Nam thì cứ đúng bảng giá này thôi, đồng giá +150k hết"** → Sora gấp và Nano gấp đều +150.000 như mọi đại lý, theo bảng Miền Nam VN26-01. Mọi đại lý
   khác: Sora gấp và Nano gấp đều +150.000. Vd Sora 10cm 1m miền Nam 572.000 → SR3 10cm 1m =
   722.000. Mã MISA gấp dùng đuôi kiểu Nano: không đuôi = 1m (SR310 = Sora gấp 3 100×200×10), -1 = 1m2, -2 = 1m4,
   -3 = 1m6 (SR210-3 = Sora gấp 2 160×200×10), -4 = 1m8, -6 = 2m2 (đối chiếu ERP 19/10/2026).
@@ -83,3 +84,8 @@ Nguồn cũ (dự phòng): Google Sheet "BẢNG GIÁ ĐL NỆM THÀNH CÔNG củ
   "phần này t chưa chốt". Gặp lại ca hẹp hơn chuẩn + dài 201–220 → HỎI Tú.
 
 - **Báo giá cho Tú LUÔN đưa 2 con số: giá GỒM VAT và giá CHƯA VAT** (= gồm VAT ÷ 1,08, ghi 2 số lẻ như ERP, vd 4.006.000 → 3.709.259,26). Áp dụng cả câu hỏi giá lẻ một mã lẫn bảng báo đơn lên ERP (thêm cột "Giá chưa VAT"). Tú dặn 25/11/2026.
+
+
+## Bổ sung 08/12/2026 (phiên cloud)
+- Tú gửi 4 PDF bảng giá đại lý: VN-01 = Miền Nam, VN-02 = Miền Trung, VN-03 = Miền Bắc, Thuần Việt 01.12.26 (mọi miền). Đã tách ra CSV ở `du-lieu/bang-gia-pdf-2026-12/` — đây là bảng giá chuẩn để lên đơn.
+- Nệm gấp +150.000 cho MỌI khách, kể cả anh Hữu Thảo (Miền Nam). Bảng PDF đã có sẵn trang Sora Gấp 3 / Nano Gấp 3, khớp đúng +150.000.

@@ -1,4 +1,5 @@
 # Dữ liệu bảng giá dạng bảng (tách từ "BẢNG GIÁ ĐL NỆM VIỆT NHẬT 2026.xlsx", Tú gửi 08/11/2026)
+> ✅ 08/12/2026 (cloud): bảng giá chuẩn MỚI ở `bang-gia-pdf-2026-12/` (tách từ PDF Tú gửi, có Gold Max + Gấp 3) — dùng thư mục đó trước.
 > ⚠️ 08/12/2026: các file VN_/TV_ là bản 08/11/2026 — CHƯA có Gold Max và có thể cũ. Nguồn giá ưu tiên: ERP Item Price "Giá đại lý - Miền X" × 1,08 → `references/bang-gia-2026.md` → CSV.
 
 Giá ĐÃ GỒM VAT 8%. Nguồn chính vẫn là `references/bang-gia-2026.md`; mấy file này để tra nhanh / đối chiếu.
