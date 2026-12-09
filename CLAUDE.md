@@ -40,3 +40,10 @@ Luật đầy đủ, mới nhất (đóng gói 08/12/2026) nằm ở skill `.cla
 Luật trong skill ghi ngày sau thì đè luật cũ ở file này.
 Bảng giá đại lý chuẩn (PDF 08/12/2026): `.claude/skills/len-don-erp/references/du-lieu/bang-gia-pdf-2026-12/`.
 Nệm gấp +150.000 áp cho MỌI khách, kể cả anh Hữu Thảo (Miền Nam) — Tú chốt 08/12/2026.
+
+## Tiết kiệm token (Tú chốt 09/12/2026)
+
+- Lưu skill / luật / bảng giá vào kho xong: mở PR rồi **gộp (merge) luôn**. Không theo dõi PR, không hẹn giờ tự kiểm tra lại.
+- Mỗi ngày dùng **một phiên "LÊN ĐƠN dd/MM/yyyy" mới**. Phiên cũ của ngày trước được đóng (archive) tự động mỗi sáng.
+- Khởi động phiên: không đọc trước skill hay bảng giá. Chỉ đọc khi có việc, và chỉ mở tờ `references/` cần tra.
+- Bảng giá, luật đã lưu trong kho thì không cần Tú gửi lại. Tú chỉ cần gửi ảnh đơn và tên khách.
