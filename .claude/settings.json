@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__ERP_Ng_i_Thu_n_Vi_t__list_documents",
+      "mcp__ERP_Ng_i_Thu_n_Vi_t__get_document",
+      "mcp__ERP_Ng_i_Thu_n_Vi_t__search_documents",
+      "mcp__ERP_Ng_i_Thu_n_Vi_t__search_link",
+      "mcp__ERP_Ng_i_Thu_n_Vi_t__search_doctype",
+      "mcp__ERP_Ng_i_Thu_n_Vi_t__search",
+      "mcp__ERP_Ng_i_Thu_n_Vi_t__fetch",
+      "mcp__ERP_Ng_i_Thu_n_Vi_t__get_doctype_info",
+      "mcp__ERP_Ng_i_Thu_n_Vi_t__create_document",
+      "mcp__ERP_Ng_i_Thu_n_Vi_t__update_document",
+      "mcp__claude-code-remote__get_session",
+      "mcp__claude-code-remote__list_sessions",
+      "mcp__claude-code-remote__set_session_title",
+      "mcp__claude-code-remote__archive_session"
+    ]
+  }
+}
