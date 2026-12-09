@@ -33,3 +33,10 @@ Công thức: `giá_gấp (ERP) = (giá_thường_có_VAT + 150.000) / 1,08`.
 
 **Ghép mã nệm gấp với nệm thường theo tên sản phẩm** (dòng, độ dày, kích thước), không suy theo hậu tố mã:
 hậu tố của mã gấp không trùng với mã thường (`SORA10-1` là 100x200 nhưng `SR310-1` là 120x200).
+
+## Lên đơn hàng mới trên ERP
+
+Luật đầy đủ, mới nhất (đóng gói 08/12/2026) nằm ở skill `.claude/skills/len-don-erp/` — đọc `SKILL.md` trước khi lên đơn.
+Luật trong skill ghi ngày sau thì đè luật cũ ở file này.
+Bảng giá đại lý chuẩn (PDF 08/12/2026): `.claude/skills/len-don-erp/references/du-lieu/bang-gia-pdf-2026-12/`.
+Nệm gấp +150.000 áp cho MỌI khách, kể cả anh Hữu Thảo (Miền Nam) — Tú chốt 08/12/2026.
