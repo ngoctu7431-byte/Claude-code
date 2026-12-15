@@ -44,10 +44,7 @@ Nệm gấp +150.000 áp cho MỌI khách, kể cả anh Hữu Thảo (Miền Na
 ## Tiết kiệm token (Tú chốt 09/12/2026)
 
 - Lưu skill / luật / bảng giá vào kho xong: mở PR rồi **gộp (merge) luôn**. Không theo dõi PR, không hẹn giờ tự kiểm tra lại.
-- Mỗi ngày Tú tự mở **một phiên mới** (chọn kho Claude-code) để lên đơn. Khi tin đầu của phiên là việc lên đơn / giá / tồn:
-  việc đầu tiên là đặt tên phiên `LÊN ĐƠN dd/MM/yyyy` (giờ Việt Nam, `set_session_title`), rồi `list_sessions` (mine) và
-  **archive mọi phiên KHÁC có tên bắt đầu bằng "LÊN ĐƠN"**, bỏ qua phiên đang chạy dở. Báo 1 dòng đã đóng phiên nào. Tú đã đồng ý (09/12/2026).
-  Cùng lúc đó gắn tag phiên **"ĐƠN ĐẶT HÀNG"** (`set_session_tags`) để phiên nằm chung nhóm "Phiên tổng ĐƠN ĐẶT HÀNG" (Tú dặn 14/12/2026).
-  (Lịch tự mở phiên không dùng được: phiên do lịch mở không có kho, ERP và công cụ đóng phiên.)
+- **Không mở phiên "LÊN ĐƠN" mới mỗi ngày nữa** (Tú chốt 15/12/2026, bỏ luật 09/12 và 14/12): cứ lên đơn tiếp trong phiên đang dùng.
+  Không tự đổi tên phiên, không archive phiên cũ, không gắn tag phiên.
 - Khởi động phiên: không đọc trước skill hay bảng giá. Chỉ đọc khi có việc, và chỉ mở tờ `references/` cần tra.
 - Bảng giá, luật đã lưu trong kho thì không cần Tú gửi lại. Tú chỉ cần gửi ảnh đơn và tên khách.
