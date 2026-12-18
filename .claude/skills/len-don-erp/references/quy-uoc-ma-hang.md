@@ -58,7 +58,7 @@ Premium = PRE · Cloudy = CLD · King Home = KH · Natural = Na (ERP thấy NA10
   → báo Tú "phải chuyển kho", không tính là hết hàng.
   GNN-LS CHƯA có giá trong bảng "Giá đại lý - Miền Nam" (chỉ có Standard Selling 183.333,33) → lên đơn phải tự nhập
   `rate` + `price_list_rate` = 183333.33.
-- GPL16 = Ga microfiber 1m6 = **198.000** gồm VAT (Tú chốt 08/11/2026 cho khách miền Nam; = Standard Selling 183.333 chưa VAT).
+- ~~GPL16 = 198.000~~ → **190.000 từ 10/12/2026** (xem SKILL.md mục ga Evis). Cũ: GPL16 = Ga microfiber 1m6 = **198.000** gồm VAT (Tú chốt 08/11/2026 cho khách miền Nam; = Standard Selling 183.333 chưa VAT).
 
 ## Bổ sung 16/11/2026
 - **Nệm GẤP 3 có mã riêng**: Sora gấp 3 = **SR3<dày>-<n>**, Nano gấp 3 = **NA3<dày>-<n>**; đuôi n kiểu Nano: (không đuôi)=1m, -1=1m2, -2=1m4, -3=1m6, -4=1m8, -5=2m, -6=2m2. Vd "Sora 2m x 2m2 x 10p gấp 3" = **SR310-6**. ĐỪNG lấy mã Sora thường (SORA10-2022).

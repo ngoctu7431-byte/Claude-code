@@ -34,6 +34,10 @@ các tờ `references/` là bản đầy đủ có lịch sử — luật ghi ng
   Gold Max (như nhau 3 miền, áp dụng từ 20/11/2026; ERP có thể CHƯA có giá → gõ tay theo bảng PDF): 10cm 1m 1.240k · 1m2 1.320k ·
   1m4 1.410k · 1m6 1.460k · 1m8 1.630k · 2m 2.030k · 2m2 2.210k; 15cm (1m4→2m2) 1.810k/1.860k/2.080k/2.480k/2.650k;
   20cm 2.210k/2.300k/2.480k/2.920k/3.100k.
+- **Ga / mền Evis — BẢNG GIÁ MỚI áp dụng từ 10/12/2026, mọi khách, đã gồm VAT** (Tú gửi 18/12/2026, `references/du-lieu/bang-gia-pdf-2026-12/ga_men_evis_2026-12-10.csv`), ĐÈ mọi giá ga cũ (GPL16 198k, GMERD-8 204k, LUCI 250k…310k):
+  Drap Microfiber Evis (GPL…/GMERD-8) 1m 175k · 1m2 180k · 1m4 185k · 1m6 190k · 1m8 200k · 2m 220k · 2m2 230k;
+  Ga Lyocell LUCI (GLC…) 1m 260k · 1m2 270k · 1m4 280k · 1m6 290k · 1m8 310k · 2m 340k · 2m2 365k; Mền lẻ Lyocell 2m×2m2 375k.
+  ERP Item Price còn giá cũ → gõ tay rate = giá ÷ 1,08 (vd GPL16 = 175.925,93). Bộ quà 7 món = 1 ga cùng cỡ nệm + 2 GNM + 1 GOM.
 - **Tăng size** = giá tấm gốc + phí (gồm VAT) × **số nấc 20cm** (1–20cm = 1 lần, 21–40 = 2 lần…). Phí từ 12/11/2026:
   Nano 150k · Nano Plus 200k · Sora/Standard/Premium/Latex Gold/Gold Max 300k · 3-Zone/King Home/Enzo 400k · Legend/Ultimate 500k ·
   Hybrid 600k · Natural/Coolax/Latex/Latex Premium 1.000k. VD Sora 2m×2m5×10 Nam = 1.390.000 + 2×300.000 = 1.990.000.

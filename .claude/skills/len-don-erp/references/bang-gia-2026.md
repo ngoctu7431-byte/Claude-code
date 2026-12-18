@@ -46,7 +46,7 @@ này, Tú bảo thay lại bằng GLOBAL 2025 ngay trong ngày. Giá nệm GLOBA
 | Foam hoạt tính Standard | 15 | 1.597.200 | 1.725.900 | 1.844.700 | 1.970.100 | 2.227.500 | 2.471.700 | 2.729.100 | |
 | Foam hoạt tính Standard | 20 | 1.970.100 | 2.098.800 | 2.227.500 | 2.349.600 | 2.600.400 | 2.851.200 | 3.105.300 | |
 
-Phụ kiện Thuần Việt (theo PDF GLOBAL 2025):
+Phụ kiện Thuần Việt (theo PDF GLOBAL 2025) — **giá ga/mền Evis dưới đây CŨ, từ 10/12/2026 theo `du-lieu/bang-gia-pdf-2026-12/ga_men_evis_2026-12-10.csv`**:
 Bộ ga Lyocell Evis LUCI 1m 250.000 · 1m2 260.000 · 1m4 270.000 · 1m6 280.000 · 1m8 290.000 · 2m 300.000 · 2m2 310.000 ·
 Chăn chần bông Lyocell Evis LUCI 1m8x2m 369.000 · Gối nằm gòn Dreamy 50x70 71.600 · Gối ôm gòn Dreamy 20x90 104.400 ·
 Gối nằm lông vũ Airy 50x70 179.000 · Gối ôm lông vũ Airy 20x90 199.650 · Gối nằm cao su 45x65 198.000 ·
