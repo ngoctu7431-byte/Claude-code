@@ -80,6 +80,7 @@ Còn trống < SL → thiếu: xem kho khác (Kho Tổ Nệm Mút, Kho Tổ Cao 
 | HKD NỆM THUẦN VIỆT- LẠI TRẦN PHƯƠNG THÙY (Phi Trần, Đà Nẵng) | Trung | địa chỉ "…Giao hàng-Vận chuyển"; "Gửi chành Anh Lợi" |
 | HKD - NỆM THUẦN VIỆT - LÊ HUỲNH KHA (Phi Trần) | Trung | "Gửi Chành Anh Lợi" (Tú hay thêm "[Đơn đặt trước 2h]") |
 | HKD NỆM THUẦN VIỆT 1 (Phi Trần) | Trung | "Gửi chành Anh Lợi" |
+| CÔNG TY TNHH MTV NỘI THẤT THANH LỊCH (Huế) | **Trung** (ERP để Bắc, đừng theo) — Nợ 0 ngày | "THANH TOÁN TRƯỚC KHI ĐI HÀNG - Gửi Chành Cường Huế - 0918382754 - 73/5 Đường số 2, KCN Vĩnh Lộc, Bình Hưng Hoà, Bình Tân" (Tú chốt 21/12/2026) |
 | CÔNG TY TNHH NỆM THẢO NGUYÊN | Nam | địa chỉ "…-Vận chuyển" (Hóc Môn) |
 | HOÀNG KHẮC TRƯỜNG (Bù Đốp) | Nam | địa chỉ "Số 939, đường ĐT759B… (BÙ ĐỐP)-Vận chuyển"; "Gửi chành xe Mai Liên (Đi Bù Đốp) - Số 6 đường 23, P. Bình Phú, Q6 - ĐT: 0918587819" |
 | Đạo Thị Út Xuân | Trung | chành Xe Liên Thành 1610 Võ Văn Kiệt P7 Q6 - 0908852855 |
@@ -102,6 +103,7 @@ Phiếu Material Request **Manufacture**, kho tổng, mỗi dòng gắn `sales_o
 (đủ SL, mô tả ghi kích thước)** + **mọi mã nệm thiếu ở Kho tổng** (kể cả kho tổ còn hàng); chỉ bỏ khi Tú nói không cần.
 Ngày cần: deadline, hoặc hôm nay Foam +3 / Cao su +4. Lưu → Xác nhận → báo mã MAT-MR-…. Đã có phiếu thì không tạo trùng.
 Mẫu JSON: `references/mau-tao-don-erp.md`.
+- **KHÔNG tạo YCVT cho Nano, Nano Plus, nệm gấp 2 / gấp 3** (NANO…, NAN…, NANP…, NA2…, NA3…, SR2…, SR3…, STDG…), kể cả hết hàng hay hạ size: các dòng này do **công ty Đông Á gia công**, mình đặt bên đó, không tự sản xuất (Tú chốt 21/12/2026, đơn 01869 Nội Thất Thanh Lịch). Thiếu hàng thì báo Tú để đặt Đông Á.
 
 ## Mẫu báo Tú (tiếng Việt, kết quả trước)
 ```
