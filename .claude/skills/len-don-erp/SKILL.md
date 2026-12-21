@@ -58,7 +58,8 @@ Còn trống < SL → thiếu: xem kho khác (Kho Tổ Nệm Mút, Kho Tổ Cao 
 | Tú cho deadline / "giao hôm nay (dd/MM)" | đúng ngày đó |
 | Đơn GẤP (chat "gửi gấp", "kịp không", "hôm nay ra chành"…) | +1 |
 | Ghi "ĐẶT ƯU TIÊN" | +2 |
-| Size chuẩn còn hàng | +2 |
+| Size chuẩn còn hàng, đặt **trước 14h** | **+1 (sáng hôm sau)** — Tú chốt 21/12/2026 |
+| Size chuẩn còn hàng, đặt từ 14h trở đi | +2 |
 | Size chuẩn HẾT (còn trống < SL) | **+4 và cảnh báo Tú** |
 | Kích thước đặt Foam / Cao su | +3 / +4 |
 
