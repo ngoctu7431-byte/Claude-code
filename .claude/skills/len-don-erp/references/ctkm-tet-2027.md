@@ -20,9 +20,10 @@ Nguồn: `D:\Ngọc Tú\WORKING\Sản phẩm\Chương trình KM\Quà tặng 2027
     - **Áp NGAY, không chờ 07/12.** Tú sửa lưng 06/12/2026: đơn 01591 để 5 Sora chung với Latex Premium + gối ("hôm qua chị dặn em rồi mà").
     - **LUẬT CHỐT CUỐI (Tú dặn lại 08/12/2026 chiều, đơn Út Xuân 01639: "chỉ khi nào khách đặt đơn đủ 10 nệm thì đơn đó mới gắn tag và ghi chú CTKM 2027 thôi, còn không đủ thì cứ coi như bình thường, không có CTKM gì cả, gom lại với đơn Nano đi"):**
       - **10+1 foam:** đếm MỌI tấm thuộc dòng foam CTKM (Premium, Standard, 3-Zone, Latex Gold, Gold Max, Enzo, Nano Plus), **MỌI CỠ kể cả 1m/1m2** (Tú tính 01632 có 2 tấm Standard 1m2 là đủ 10).
-        - **≥10 tấm** → đơn CTKM: chỉ các tấm foam CTKM đó (+ nệm cao su CTKM nếu có), ghi chú "[CTKM 2027]" + tag "CTKM 2027", KHÔNG bỏ nệm quà vào đơn. Hàng khác (Sora, Nano, King Home, Natural, gối/ga bán…) → đơn thường riêng.
+        - **≥10 tấm** → đơn CTKM: chỉ các tấm foam CTKM đó, ghi chú "[CTKM 2027]" + tag "CTKM 2027", KHÔNG bỏ nệm quà vào đơn. Hàng khác (Sora, Nano, King Home, Natural, gối/ga bán…) → đơn thường riêng.
         - **<10 tấm** → ĐƠN THƯỜNG: không tách, không ghi chú, không tag (vd 01640 Út Xuân = Latex Gold + Nano chung 1 đơn; 01628 Hữu Thảo 8 Latex Gold — đã gỡ tag em gắn nhầm).
       - **Nệm cao su có gối tặng** (Latex Premium, Titan, President, Green Premier, Hybrid, Coolax, Ultimate): luôn là đơn CTKM — gối 0đ + ghi chú + tag, tách hàng khác ra.
+      - **3 LOẠI ĐƠN TÁCH RIÊNG, KHÔNG GỘP (Tú nhắc lại 24/12/2026, đơn 01927 Lê Huỳnh Kha để 20 gối bán chung với 10 tấm Standard → tách gối ra 01930):** (1) đơn tặng NỆM 10+1 (chỉ foam CTKM); (2) đơn tặng GỐI (nệm cao su CTKM + gối 0đ); (3) đơn THƯỜNG cho mọi hàng ngoài CTKM (gối/ga bán, túi PE, Sora…). Đồ gửi kèm (túi PE…) ghi ở đơn thường.
       - Sửa lưng cùng ngày theo thứ tự: Sora 1m để chung 01632 → em tách nhưng đem cả Standard 1m2 qua đơn Sora (sai) → trả lại → em gắn ghi chú/tag cho cả đơn chưa đủ 10 (sai, 01639). `ctkm2027.tach` + `ap_dung` nay đúng luật trên, đã chạy thử 4 ca.
       - Trước khi báo đơn: soát lại đơn CTKM xem còn dòng nào không đủ điều kiện không.
     - `tao-don.py` + `ctkm2027.tach()` TỰ TÁCH, in ">> TACH DON CTKM".
