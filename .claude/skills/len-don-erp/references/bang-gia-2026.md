@@ -209,7 +209,7 @@ Nguồn: `D:\Ngọc Tú\WORKING\Sản phẩm\Bảng giá\Báo giá Túi, bao keo
 | Túi PE in Việt Nhật | 70.000 | 64.814,81 | TIVN<khổ> |
 | Túi PE in Thuần Việt | 70.000 | 64.814,81 | TPEITV<khổ> |
 | Túi PE trong | 70.000 | 64.814,81 | TPET<khổ> |
-| Túi nhựa Sora Việt Nhật 6 zem | 70.000 | 64.814,81 | TSR<khổ> |
+| Túi nhựa Sora Việt Nhật 6 zem | **100.000** (Tú sửa 26/12/2026, đơn 01963 Hữu Thảo; PDF ghi 70.000) | 92.592,59 | TSR<khổ> |
 | Bao dứa | 100.000 | 92.592,59 | BD |
 | Bao keo khóa kéo 3-Zone | 100.000 | 92.592,59 | BK<dày>-<size> (BK17-4 = 17cm 1m8) |
 | Túi PVC có khóa kéo 5 zem | 100.000 | 92.592,59 | TN5z<dày>-<size> |
