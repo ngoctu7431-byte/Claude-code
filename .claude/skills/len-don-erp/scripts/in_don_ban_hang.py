@@ -7,6 +7,7 @@ don.json lấy từ get_document Sales Order, các khoá:
   address_display, contact_display, set_warehouse, sales_person (= sales_team[0].sales_person),
   items[{item_code, item_name, uom, qty, rate, amount, ghi_chu}], net_total, total_taxes_and_charges,
   rounded_total, crm_ghi_chu_giao (ghi chú đơn — in dưới dòng Bằng chữ)
+  khong_gia: true → in "PHIẾU XUẤT KHO" KHÔNG giá (bỏ cột đơn giá, thành tiền, bằng chữ, tổng tiền; Tú xin 26/12/2026)
 """
 import json, os, re, sys
 from PIL import Image, ImageDraw, ImageFont
@@ -119,7 +120,8 @@ def render(d, out):
     text(125, 56, 'Địa chỉ: Đường số 8, Cụm Công Nghiệp Hoàng Gia, ấp Mới 2, Xã Mỹ Hạnh, Tỉnh Tây Ninh', f11)
     dr.line([S(M), S(88), S(W - M), S(88)], fill='black', width=S(1))
     y, m, dd = d['transaction_date'].split('-')
-    text(W / 2, 112, 'ĐƠN BÁN HÀNG', font(19, True), anchor='ma')
+    kg = bool(d.get('khong_gia'))
+    text(W / 2, 112, 'PHIẾU XUẤT KHO' if kg else 'ĐƠN BÁN HÀNG', font(19, True), anchor='ma')
     text(W / 2, 142, f"Số: {d['name']} · Ngày {dd} tháng {m} năm {y}", f11b, anchor='ma')
 
     # Hai khung
@@ -151,6 +153,8 @@ def render(d, out):
     # Bảng hàng
     cols = [('STT', 32, 'c'), ('Mã hàng', 82, 'l'), ('Tên hàng', 0, 'l'), ('ĐVT', 40, 'c'), ('Số lượng', 62, 'r'),
             ('Đơn giá\n(chưa VAT)', 78, 'r'), ('Thành tiền', 84, 'r'), ('Ghi chú', 100, 'l')]
+    if kg:
+        cols = cols[:5] + [('Ghi chú', 180, 'l')]
     fixed = sum(c[1] for c in cols)
     cols[2] = ('Tên hàng', (W - 2 * M) - fixed, 'l')
     xs = [M]
@@ -176,18 +180,23 @@ def render(d, out):
                     text(xs[i] + 5, y0 + j * LH, l, fonts[i])
         ty += h
 
-    row([c[0] for c in cols], [f11b] * 8, fill=(230, 230, 230), min_h=44)
+    nc = len(cols)
+    row([c[0] for c in cols], [f11b] * nc, fill=(230, 230, 230), min_h=44)
     for i, it in enumerate(d['items'], 1):
-        row([i, it['item_code'], it['item_name'], it['uom'], so(it['qty']), so(it['rate']), so(it['amount']),
-             it.get('ghi_chu') or ''], [f11] * 8, min_h=38)
-    row(['', '', 'Tổng', '', so(sum(it['qty'] for it in d['items'])), '', so(d['net_total']), ''],
-        [f11, f11, f11b, f11, f11b, f11, f11b, f11])
+        cells = [i, it['item_code'], it['item_name'], it['uom'], so(it['qty'])]
+        cells += [it.get('ghi_chu') or ''] if kg else [so(it['rate']), so(it['amount']), it.get('ghi_chu') or '']
+        row(cells, [f11] * nc, min_h=38)
+    tong = ['', '', 'Tổng', '', so(sum(it['qty'] for it in d['items']))]
+    tong += [''] if kg else ['', so(d['net_total']), '']
+    row(tong, [f11, f11, f11b, f11, f11b] + [f11] * (nc - 5))
 
     # Chân trang
     fy = ty + 14
     left_w = 420
     yl = fy
-    lines = wrap(dr, 'Bằng chữ: ' + bang_chu(d['rounded_total']), f11, S(left_w))
+    if kg:
+        left_w = W - 2 * M
+    lines = [] if kg else wrap(dr, 'Bằng chữ: ' + bang_chu(d['rounded_total']), f11, S(left_w))
     for l in lines:
         text(M, yl, l, f11)
         yl += LH
@@ -195,6 +204,10 @@ def render(d, out):
     if gc:
         yl += 4
         yl += para(M, yl, 'Ghi chú: ' + gc, f11, left_w)
+    if kg:
+        H = yl + 20
+        img.crop((0, 0, W * K, S(H))).save(out)
+        return
     rx0, rx1 = W - M - 280, W - M
     text(rx0, fy, 'Cộng tiền hàng', f11); text(rx1, fy, so(d['net_total']), f11, anchor='ra')
     text(rx0, fy + 22, 'Thuế GTGT 8%', f11); text(rx1, fy + 22, so(d['total_taxes_and_charges']), f11, anchor='ra')
